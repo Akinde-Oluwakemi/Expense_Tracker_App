@@ -1,0 +1,14 @@
+
+<h2>Expense Tracker</h2>
+
+<form method="post">
+<input name="name" placeholder="Expense name">
+<input name="amount" placeholder="Amount">
+<button>Add</button>
+</form>
+
+<ul>
+{% for e in expenses %}
+<li>{{e[1]}} - ${{e[2]}}</li>
+{% endfor %}
+</ul>
